@@ -1,0 +1,82 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thêm 200 ảnh mô phỏng để xem AP50 trên ảnh thật có tăng không.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_v": 0.4
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 64,
+  "labels": "e4ee099d85fd",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 31,
+        "tp": 13,
+        "fp": 5,
+        "ap50": 60.6,
+        "recall": 41.9,
+        "precision": 72.2
+      },
+      "car": {
+        "support": 91,
+        "tp": 58,
+        "fp": 20,
+        "ap50": 72.5,
+        "recall": 63.7,
+        "precision": 74.4
+      },
+      "all": {
+        "support": 122,
+        "tp": 71,
+        "fp": 25,
+        "ap50": 66.5,
+        "recall": 58.2,
+        "precision": 74.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 0,
+        "ap50": 99.3,
+        "recall": 92.3,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 45,
+        "fp": 0,
+        "ap50": 99.7,
+        "recall": 93.8,
+        "precision": 100.0
+      }
+    }
+  }
+}
